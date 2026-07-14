@@ -1,34 +1,49 @@
 # 📊 Social Media Engagement Dashboard
 
-## Project Overview
-
-The **Social Media Engagement Dashboard** is an interactive Power BI project created to analyze social media performance across different platforms, content types, categories, sentiments, posting days, and time slots.
-
-This dashboard helps identify the best-performing platforms, content formats, posting times, and overall engagement trends.
+An interactive **Power BI dashboard** created to analyze social media performance across platforms, content types, categories, sentiments, posting days, and time slots.
 
 ---
 
-## Dashboard Preview
+## 📌 Project Overview
+
+The **Social Media Engagement Dashboard** provides a complete overview of social media performance.
+
+It helps identify:
+
+- The best-performing social media platform
+- The most engaging content type
+- Monthly engagement trends
+- Audience sentiment
+- The best day to publish content
+- The best time slot for posting
+- Overall views, shares, posts, and engagement rate
+
+The dashboard contains interactive filters that allow users to explore the data according to platform, content type, category, sentiment, and date.
+
+---
+
+## 🖼️ Dashboard Preview
 
 ![Social Media Engagement Dashboard](Dashboard_Preview.png)
 
 ---
 
-## Project Objectives
+## 🎯 Project Objectives
 
-The main objectives of this project are to:
+The main objectives of this project are:
 
-- Track overall social media performance.
-- Compare engagement across different platforms.
-- Identify the best-performing content types.
-- Analyze monthly engagement trends.
-- Understand audience sentiment.
-- Find the best day and time to publish content.
-- Allow users to filter the dashboard dynamically.
+- Track overall social media performance
+- Compare engagement across different platforms
+- Identify the best-performing content types
+- Analyze monthly engagement trends
+- Understand audience sentiment
+- Find the best day and time to publish content
+- Provide interactive filtering for detailed analysis
+- Support data-driven social media decisions
 
 ---
 
-## Key Performance Indicators
+## 📈 Key Performance Indicators
 
 | KPI | Value |
 |---|---:|
@@ -40,13 +55,13 @@ The main objectives of this project are to:
 
 ---
 
-## Dashboard Features
+## 📊 Dashboard Analysis
 
 ### 1. Engagement by Platform
 
-This chart compares total engagement across different social media platforms.
+This visual compares total engagement across different social media platforms.
 
-| Platform | Engagement |
+| Platform | Total Engagement |
 |---|---:|
 | TikTok | 23.42M |
 | Instagram | 7.50M |
@@ -55,22 +70,27 @@ This chart compares total engagement across different social media platforms.
 | Twitter | 3.81M |
 | LinkedIn | 0.76M |
 
-TikTok generated the highest engagement among all platforms.
+**Insight:** TikTok generated the highest engagement, while LinkedIn recorded the lowest engagement.
+
+---
 
 ### 2. Monthly Engagement Trend
 
-The line chart shows monthly engagement performance across 2024 and 2025.
+The monthly engagement trend visual shows how engagement changed across 2024 and 2025.
 
-It helps identify:
+This chart helps identify:
 
-- Engagement growth and decline
 - High-performing months
+- Low-performing months
+- Monthly increases and decreases
 - Seasonal engagement patterns
-- Changes in audience activity over time
+- Audience activity over time
 
-### 3. Top Content Types by Engagement
+---
 
-| Content Type | Engagement |
+### 3. Top 5 Content Types by Engagement
+
+| Content Type | Total Engagement |
 |---|---:|
 | Video | 10.52M |
 | Stitch | 7.90M |
@@ -78,7 +98,9 @@ It helps identify:
 | Story | 3.18M |
 | Live | 2.95M |
 
-Video content generated the highest overall engagement.
+**Insight:** Video content generated the highest engagement among all content types.
+
+---
 
 ### 4. Engagement by Sentiment
 
@@ -88,11 +110,13 @@ Video content generated the highest overall engagement.
 | Neutral | 16.12M | 34.06% |
 | Negative | 6.78M | 14.33% |
 
-Positive sentiment contributed more than half of the total engagement.
+**Insight:** Positive sentiment contributed more than half of the total engagement.
+
+---
 
 ### 5. Best Day to Post
 
-| Day | Engagement |
+| Day | Total Engagement |
 |---|---:|
 | Monday | 6.66M |
 | Tuesday | 6.93M |
@@ -102,22 +126,25 @@ Positive sentiment contributed more than half of the total engagement.
 | Saturday | 6.43M |
 | Sunday | 6.32M |
 
-Wednesday was the best-performing day with **7.49M engagement**.
+**Insight:** Wednesday was the best-performing day, generating 7.49M total engagement.
+
+---
 
 ### 6. Day and Time-Slot Heatmap
 
-The heatmap compares engagement rates across different days and time slots.
+The heatmap compares engagement rates across different days and posting time slots.
 
 It helps identify:
 
 - The most effective posting time
-- High-engagement day and time combinations
-- Low-performing publishing periods
+- The best day and time combination
+- High-engagement publishing periods
+- Low-performing posting periods
 - Audience activity patterns
 
 ---
 
-## Dashboard Filters
+## 🔍 Dashboard Filters
 
 The dashboard includes the following interactive filters:
 
@@ -127,23 +154,26 @@ The dashboard includes the following interactive filters:
 - Category
 - Sentiment
 
-These filters allow users to analyze specific sections of the dataset.
+These filters allow users to explore specific sections of the data and perform detailed analysis.
 
 ---
 
-## Key Insights
+## 💡 Key Insights
 
 - TikTok was the strongest platform with **23.42M engagement**.
 - Video was the best-performing content type with **10.52M engagement**.
-- Wednesday generated the highest day-wise engagement.
+- Wednesday generated the highest day-wise engagement with **7.49M**.
 - Positive sentiment represented **51.61%** of total engagement.
 - LinkedIn recorded the lowest platform engagement.
-- The monthly trend showed noticeable engagement fluctuations across 2024 and 2025.
-- The time-slot heatmap helps identify the most effective publishing schedule.
+- Monthly engagement showed noticeable fluctuations across 2024 and 2025.
+- The heatmap helps identify the most effective day and time for publishing content.
+- The dashboard recorded an average engagement rate of **11.96%**.
+- A total of **554.84M views** were generated from 5,000 posts.
+- Total shares reached **4.18M**.
 
 ---
 
-## Tools and Technologies Used
+## 🛠️ Tools and Technologies Used
 
 - Power BI
 - Power Query
@@ -151,27 +181,86 @@ These filters allow users to analyze specific sections of the dataset.
 - Microsoft Excel
 - CSV Dataset
 - Data Cleaning
+- Data Transformation
 - Data Modelling
 - Data Visualization
+- Business Intelligence
 
 ---
 
-## Project Workflow
+## ⚙️ Project Workflow
 
 1. Collected the social media engagement dataset.
 2. Imported the dataset into Power BI.
-3. Checked for missing values and data-quality issues.
-4. Corrected data types using Power Query.
-5. Created a date table for time-based analysis.
-6. Built relationships between the required tables.
-7. Created DAX measures for KPIs.
-8. Designed charts and interactive filters.
-9. Applied dashboard formatting and visual improvements.
-10. Reviewed the final dashboard and extracted business insights.
+3. Reviewed the dataset structure.
+4. Checked for missing values and duplicate records.
+5. Corrected column names and data types.
+6. Cleaned and transformed the data using Power Query.
+7. Created a date table for time-based analysis.
+8. Established relationships between tables.
+9. Created calculated columns where required.
+10. Created DAX measures for dashboard KPIs.
+11. Designed KPI cards.
+12. Created platform and content-type analysis charts.
+13. Created the monthly engagement trend.
+14. Created the sentiment distribution chart.
+15. Created the best-day-to-post visual.
+16. Created the day and time-slot heatmap.
+17. Added interactive dashboard filters.
+18. Applied formatting and visual improvements.
+19. Tested dashboard interactions.
+20. Extracted key business insights.
 
 ---
 
-## Repository Structure
+## 📐 DAX Measures
+
+Some of the important measures used in the dashboard are:
+
+```DAX
+Total Posts =
+COUNTROWS('Social Media Data')
+```
+
+```DAX
+Total Views =
+SUM('Social Media Data'[Views])
+```
+
+```DAX
+Total Likes =
+SUM('Social Media Data'[Likes])
+```
+
+```DAX
+Total Comments =
+SUM('Social Media Data'[Comments])
+```
+
+```DAX
+Total Shares =
+SUM('Social Media Data'[Shares])
+```
+
+```DAX
+Total Engagement =
+[Total Likes] + [Total Comments] + [Total Shares]
+```
+
+```DAX
+Average Engagement Rate =
+DIVIDE(
+    [Total Engagement],
+    [Total Views],
+    0
+)
+```
+
+> The table and column names may need to be changed according to the names used in the Power BI file.
+
+---
+
+## 📂 Repository Structure
 
 ```text
 Social-Media-Engagement-Dashboard/
@@ -180,3 +269,97 @@ Social-Media-Engagement-Dashboard/
 ├── Dashboard_Preview.png
 ├── Social_Media_Engagement_Dashboard.pbix
 └── social_media_engagement_dataset.csv
+```
+
+---
+
+## 🚀 How to Use This Project
+
+1. Download or clone this repository.
+2. Install Power BI Desktop.
+3. Open the `Social_Media_Engagement_Dashboard.pbix` file.
+4. Update the dataset location if Power BI requests a new file path.
+5. Refresh the data.
+6. Use the dashboard filters to explore the report.
+7. Select different platforms, content types, sentiments, categories, and dates for detailed analysis.
+
+---
+
+## 💼 Business Value
+
+This dashboard can help social media managers, marketing teams, content creators, and business analysts to:
+
+- Understand social media performance
+- Identify the strongest platform
+- Select the best-performing content format
+- Improve content planning
+- Optimize posting schedules
+- Track audience sentiment
+- Compare engagement across platforms
+- Make data-driven marketing decisions
+- Improve future social media strategies
+- Focus resources on high-performing content
+
+---
+
+## 📚 Skills Demonstrated
+
+- Data Cleaning
+- Data Transformation
+- Data Modelling
+- DAX Calculations
+- KPI Development
+- Dashboard Designing
+- Data Visualization
+- Trend Analysis
+- Sentiment Analysis
+- Business Insight Generation
+- Interactive Reporting
+- Power BI Development
+
+---
+
+## 🔮 Future Improvements
+
+The dashboard can be improved further by adding:
+
+- Follower growth analysis
+- Campaign performance analysis
+- Paid versus organic engagement
+- Geographic audience analysis
+- Device-based engagement analysis
+- Hashtag performance
+- Conversion rate analysis
+- Revenue generated from social media
+- Platform-wise engagement rate
+- Content performance forecasting
+
+---
+
+## 👤 Author
+
+**Aftab Monye**
+
+Aspiring Data Analyst
+
+### Technical Skills
+
+Excel | SQL | Power BI | Tableau | Python
+
+### LinkedIn
+
+[Connect with me on LinkedIn](https://www.linkedin.com/in/aftab-monye/)
+
+---
+
+## 🤝 Feedback
+
+Feedback and suggestions are welcome.
+
+Feel free to explore the project and share your thoughts.
+
+---
+
+## ⭐ Support
+
+If you found this project helpful, consider giving the repository a star.
